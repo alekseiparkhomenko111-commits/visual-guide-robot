@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.guide-stop
+*.log
+.vs/
+Thumbs.db
+windows/Routes.exe

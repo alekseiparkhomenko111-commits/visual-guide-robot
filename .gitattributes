@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=crlf
+*.cmd text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.png binary
+*.jpg binary
+*.exe binary
+*.pt binary
+*.mp4 binary
+*.onnx binary
